@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery Website</title>
+    <link rel="stylesheet" href="stylecss/style.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="Images/logo.png" alt="Logo">
+        </div>
+        <div class="search-container">
+            <input type="text" placeholder="Search...">
+        </div>
+        <div class="hello-food">Hello Food</div>
+        <div class="hamburger" id="hamburger">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#menu-link">Menu</a></li>
+            <li><a href="#ordernow">Order</a></li>
+            <li><a href="about_us.html">About Us</a></li>
+            <li><a href="#contactnow">Contact</a></li>
+        </ul>
+    </nav>
+    <section class="hero" id="home-link">
+        <div class="hero-content">
+            <h1>Welcome to <br> Hello Food</h1>
+            <p>Delicious meals delivered to your doorsteps, fast and fresh!</p>
+            <a href="#" class="cta-button">Order Now</a>
+        </div>
+    </section>
+    <!-- Menu section -->
+    <section class="menu-section" id="menu-link" style="background-image: url(Images/menu.jpg);">
+        <h1 class="section-title">OUR MENU</h1>
+        <div class="menu-container">
+            <div class="menu-items">
+                <a href="#" class="menu-item" data-item="Pizza">Pizza - $10</a>
+                <a href="#" class="menu-item" data-item="Burger">Burger - $8</a>
+                <a href="#" class="menu-item" data-item="Pasta">Pasta - $12</a>
+                <a href="#" class="menu-item" data-item="Salad">Salad - $7</a>
+                <a href="#" class="menu-item" data-item="Steak">Steak - $20</a>
+                <a href="#" class="menu-item" data-item="Sandwich">Sandwich - $9</a>
+                <a href="#" class="menu-item" data-item="Tacos">Tacos - $11</a>
+                <a href="#" class="menu-item" data-item="Noodles">Noodles - $13</a>
+                <a href="#" class="menu-item" data-item="Ice Cream">Ice Cream - $5</a>
+            </div>
+            <div class="offer-box">
+                <h2>Weekly Offers</h2>
+                <p>Monday: Buy 1 Pizza, Get 1 Free</p>
+                <p>Tuesday: 20% off on Burgers</p>
+                <p>Wednesday: Free Drink with Pasta</p>
+                <p>Thursday: 10% off on Salads</p>
+                <p>Friday: 15% off on Ice cream</p>
+                <p>Saturday: Buy 1 Steak, Get 1 Free</p>
+                <p>Sunday: 25% off on Noodles</p>
+            </div>
+        </div>
+        <div class="item-details">
+            <button class="close-button">&times;</button>
+            <p id="item-name"></p>
+            <p>Sizes: Large, Medium, Small</p>
+            <p>Prices: $10, $7, $5</p>
+        </div>
+    </section>
+    <section class="order-section" id="ordernow">
+        <h2>Order Now!</h2>
+        <div class="food-grid">
+            <div class="food-item">
+                <h4 style="text-align: center;">pizza</h4>
+                <img src=Images/items/pizza.png alt="Food Item 1">
+                <p>Price: $10</p>
+                <a href="javascript:void(0)" class="today-offer">Today's Offer</a>
+            </div>
+            <div class="food-item">
+                <h4 style="text-align: center;">burger</h4>
+                <img src=Images/items/burger.png alt="Food Item 2">
+                <p>Price: $12</p>
+                <a href="javascript:void(0)" class="today-offer">Today's Offer</a>
+            </div>
+            <div class="food-item">
+                <h4 style="text-align: center;">noodles</h4>
+                <img src=Images/items/noodles.png alt="Food Item 3">
+                <p>Price: $15</p>
+                <a href="javascript:void(0)" class="today-offer">Today's Offer</a>
+            </div>
+            <div class="food-item">
+                <h4 style="text-align: center;">pasta</h4>
+                <img src=Images/items/pasta.png alt="Food Item 4">
+                <p>Price: $11</p>
+                <a href="javascript:void(0)" class="today-offer">Today's Offer</a>
+            </div>
+            <div class="food-item">
+                <h4 style="text-align: center;">Salad</h4>
+                <img src=Images/items/salad.png alt="Food Item 5">
+                <p>Price: $14</p>
+                <a href="javascript:void(0)" class="today-offer">Today's Offer</a>
+            </div>
+            <div class="food-item">
+                <h4 style="text-align: center;">Sandwich</h4>
+                <img src=Images/items/sandwich.png alt="Food Item 6">
+                <p>Price: $16</p>
+                <a href="javascript:void(0)" class="today-offer">Today's Offer</a>
+            </div>
+            <div class="food-item">
+                <h4 style="text-align: center;">Sushi</h4>
+                <img src=Images/items/sushi.png alt="Food Item 7">
+                <p>Price: $13</p>
+                <a href="javascript:void(0)" class="today-offer">Today's Offer</a>
+            </div>
+            <div class="food-item">
+                <h4 style="text-align: center;">Tacos</h4>
+                <img src=Images/items/tacos.png alt="Food Item 8">
+                <p>Price: $9</p>
+                <a href="javascript:void(0)" class="today-offer">Today's Offer</a>
+            </div>
+            <div class="food-item">
+                <h4 style="text-align: center;">Ice Cream</h4>
+                <img src=Images/items/icecream.png alt="Food Item 9">
+                <p>Price: $3</p>
+                <a href="javascript:void(0)" class="today-offer">Today's Offer</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="overlay"></div>
+    <div class="weekly-offer-box">
+        <button class="close-btn">&times;</button>
+        <h3>Weekly Offers</h3>
+        <p>Monday: 10% off on all items</p>
+        <p>Tuesday: Buy 1 Get 1 Free</p>
+        <p>Wednesday: 15% off on all orders above $30</p>
+        <p>Thursday: Free dessert with every meal</p>
+        <p>Friday: 20% off on all drinks</p>
+        <p>Saturday: Family pack discounts</p>
+        <p>Sunday: Special brunch offers</p>
+    </div>
+    </section>
+
+    <section class="contact-section" id="contactnow">
+        <div class="contact-container">
+            <h2>Contact Us</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact">Contact no.</label>
+                    <input type="number" id="contact" name="contact" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+            <div class="address">
+                <p>Pind bappiana, dist mansa</p>
+                <p>Email: hello@example.com</p>
+                <p>Phone: +91 6284557096</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const hamburger = document.getElementById('hamburger');
+            const navLinks = document.getElementById('nav-links');
+
+            const overlay = document.querySelector('.overlay');
+            const offerBox = document.querySelector('.weekly-offer-box');
+            const closeOfferBtn = document.querySelector('.close-btn');
+
+            const itemDetails = document.querySelector('.item-details');
+            const closeItemBtn = document.querySelector('.close-button');
+
+            // ✅ Hamburger toggle
+            hamburger.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+                hamburger.classList.toggle('active');
+            });
+
+            // ✅ MENU ITEMS POPUP
+            document.querySelectorAll('.menu-item').forEach(item => {
+                item.addEventListener('click', (event) => {
+                    event.preventDefault();
+
+                    const itemName = item.dataset.item;
+                    document.getElementById('item-name').textContent = itemName;
+
+                    itemDetails.style.display = 'block';
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+
+            // ✅ CLOSE MENU POPUP
+            closeItemBtn.addEventListener('click', () => {
+                itemDetails.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+
+            // ✅ TODAY OFFER POPUP
+            document.querySelectorAll('.today-offer').forEach(link => {
+                link.addEventListener('click', (event) => {
+                    event.preventDefault();
+
+                    overlay.style.display = 'block';
+                    offerBox.style.display = 'block';
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+
+            // ✅ CLOSE TODAY OFFER POPUP (button)
+            closeOfferBtn.addEventListener('click', () => {
+                overlay.style.display = 'none';
+                offerBox.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+
+            // ✅ CLOSE TODAY OFFER (click outside)
+            overlay.addEventListener('click', () => {
+                overlay.style.display = 'none';
+                offerBox.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+
+            // ✅ Close menu when nav link clicked
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('active');
+                    hamburger.classList.remove('active');
+                });
+            });
+
+            // ✅ Scroll navbar behavior (smooth)
+            let lastScroll = 0;
+            const nav = document.querySelector('nav');
+
+            window.addEventListener('scroll', () => {
+                let currentScroll = window.pageYOffset;
+
+                if (currentScroll <= 0) {
+                    nav.style.top = "0";
+                    return;
+                }
+
+                if (currentScroll > lastScroll) {
+                    nav.style.top = "-80px"; // hide
+                } else {
+                    nav.style.top = "0"; // show
+                }
+
+                lastScroll = currentScroll;
+            });
+            const form = document.querySelector('form');
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault(); // stop actual submit
+
+                form.reset(); // clears all inputs
+
+                // optional: little feedback so user feels it worked
+                alert("Message sent successfully!");
+            });
+
+        });
+    </script>
+</body>
+
+</html>
