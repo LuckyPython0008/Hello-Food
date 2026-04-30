@@ -188,13 +188,13 @@
             const itemDetails = document.querySelector('.item-details');
             const closeItemBtn = document.querySelector('.close-button');
 
-            // ✅ Hamburger toggle
+            // Hamburger toggle
             hamburger.addEventListener('click', () => {
                 navLinks.classList.toggle('active');
                 hamburger.classList.toggle('active');
             });
 
-            // ✅ MENU ITEMS POPUP
+            // MENU ITEMS POPUP
             document.querySelectorAll('.menu-item').forEach(item => {
                 item.addEventListener('click', (event) => {
                     event.preventDefault();
@@ -207,13 +207,13 @@
                 });
             });
 
-            // ✅ CLOSE MENU POPUP
+            // CLOSE MENU POPUP
             closeItemBtn.addEventListener('click', () => {
                 itemDetails.style.display = 'none';
                 document.body.style.overflow = 'auto';
             });
 
-            // ✅ TODAY OFFER POPUP
+            // TODAY OFFER POPUP
             document.querySelectorAll('.today-offer').forEach(link => {
                 link.addEventListener('click', (event) => {
                     event.preventDefault();
@@ -224,21 +224,21 @@
                 });
             });
 
-            // ✅ CLOSE TODAY OFFER POPUP (button)
+            // CLOSE TODAY OFFER POPUP (button)
             closeOfferBtn.addEventListener('click', () => {
                 overlay.style.display = 'none';
                 offerBox.style.display = 'none';
                 document.body.style.overflow = 'auto';
             });
 
-            // ✅ CLOSE TODAY OFFER (click outside)
+            // CLOSE TODAY OFFER (click outside)
             overlay.addEventListener('click', () => {
                 overlay.style.display = 'none';
                 offerBox.style.display = 'none';
                 document.body.style.overflow = 'auto';
             });
 
-            // ✅ Close menu when nav link clicked
+            // Close menu when nav link clicked
             document.querySelectorAll('.nav-links a').forEach(link => {
                 link.addEventListener('click', () => {
                     navLinks.classList.remove('active');
@@ -246,7 +246,7 @@
                 });
             });
 
-            // ✅ Scroll navbar behavior (smooth)
+            //  Scroll navbar behavior (smooth)
             let lastScroll = 0;
             const nav = document.querySelector('nav');
 
